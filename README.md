@@ -1,173 +1,74 @@
-<!-- 🌌 HEADER -->
-<p align="center">
-  <img src="https://github.com/DirtyPlayBoy/DirtyPlayBoy/blob/main/banner.png?raw=true" width="80%" alt="Dirty PlayBoy Banner"/>
-</p>
-
-<h1 align="center">💫 Привет, я <span style="color:#b600ff">Dirty PlayBoy</span>!</h1>
+<h1 align="center">Evgeni Salamakha</h1>
 
 <p align="center">
-🎧 Музыкант, маркетолог и разработчик. <br>
-Создаю сайты, Python-приложения и музыку под ником <a href="https://101beat.com/ru/profile/14001"><b>DirtyBeats</b></a>. <br>
-Работаю в стиле <b>Vibe-Coding</b> - с атмосферой, визуалом и помощью искусственного интеллекта 🤖
+  <b>Software Engineer</b> · Desktop &amp; Web Applications · Voice AI · Business Automation
 </p>
 
 <p align="center">
-  <img src="https://github.com/DirtyPlayBoy/DirtyPlayBoy/main/Night-Coding.gif?raw=true" width="350" alt="Coding at Night Animation"/>
+  <a href="https://orionpc.ru"><img alt="Website" src="https://img.shields.io/badge/Website-orionpc.ru-0A66C2?style=flat-square&logo=googlechrome&logoColor=white"></a>
+  <a href="mailto:evgenisalamakha@yandex.ru"><img alt="Email" src="https://img.shields.io/badge/Email-evgenisalamakha@yandex.ru-EA4335?style=flat-square&logo=gmail&logoColor=white"></a>
+  <a href="https://t.me/dirtystudio"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-@dirtystudio-26A5E4?style=flat-square&logo=telegram&logoColor=white"></a>
+  <img alt="Location" src="https://img.shields.io/badge/Location-Moscow,%20Russia-555555?style=flat-square&logo=googlemaps&logoColor=white">
 </p>
 
 ---
 
-## ⚡ Навыки и уровень владения
+## About me
 
-| 💻 Навык | 📈 Уровень | 💬 Комментарий |
-|-----------|------------|----------------|
-| 🐍 **Python** | ██████░░░░░ 60% | Пишу приложения, работаю с sqlite3, os, asyncio |
-| 🌐 **HTML** | ███████░░░░ 70% | Верстаю страницы, делаю адаптивную структуру |
-| 🎨 **CSS** | ██████░░░░░ 60% | Оформляю, создаю анимации и flex-интерфейсы |
-| ⚙️ **Git & GitHub** | █████░░░░░░ 50% | Управляю репозиториями и ветками |
-| 🧑‍🎨 **Figma / Photoshop / Illustrator** | █████████░░ 90% | Разрабатываю UI, логотипы, обложки и баннеры |
-| 🎧 **FL Studio (DirtyBeats)** | ██████████░ 95% | Пишу биты, делаю звук и атмосферу |
+I design and ship complete products end-to-end: from architecture and backend to desktop clients and UI.
+My focus is **desktop applications** (Tauri 2 / Electron), **voice AI assistants**, **remote desktop / networking tools** and **business automation systems**.
 
----
-
-## 🧠 Мой подход: Vibe Coding + AI
-
-<p align="center">
-💭 Я создаю не просто код, а целую атмосферу.  
-Использую искусственный интеллект для вдохновения, идей, генерации визуала и ускорения работы.
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/AI%20Development-6E00FF?style=for-the-badge&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Vibe%20Coding-FF00FF?style=for-the-badge&logo=sparkfun&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Dirty%20PlayBoy%20Mode-000000?style=for-the-badge&logo=firefoxbrowser&logoColor=white"/>
-</p>
+- 10+ production projects: desktop apps, CRM systems, Telegram bots, static and Next.js websites
+- Strong stack: **Python, TypeScript, Rust, PHP, React, Next.js, Tauri, Electron, SQLite, PostgreSQL**
+- I care about clean architecture, typing, tests, CI and security hygiene
+- Based in Moscow, Russia · open to new opportunities
 
 ---
 
-## 💻 Технологии
+## Featured projects
 
-<p align="center">
-  <a href="https://developer.mozilla.org/ru/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML-FF5722?style=for-the-badge&logo=html5&logoColor=white"/></a>
-  <a href="https://developer.mozilla.org/ru/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS-2196F3?style=for-the-badge&logo=css3&logoColor=white"/></a>
-  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=F7CB3C"/></a>
-  <a href="https://www.sqlite.org/"><img src="https://img.shields.io/badge/SQLite-044A64?style=for-the-badge&logo=sqlite&logoColor=white"/></a>
-  <a href="https://wordpress.org/"><img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white"/></a>
-  <a href="https://code.visualstudio.com/"><img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/></a>
-  <a href="https://github.com/"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-</p>
-
----
-
-## 🧩 Софт, с которым я работаю
-
-### 🎨 Графика
-<p align="center">
-  <a href="https://www.adobe.com/products/photoshop.html"><img src="https://img.shields.io/badge/Photoshop-001E36?style=for-the-badge&logo=adobephotoshop&logoColor=31A8FF"/></a>
-  <a href="https://www.adobe.com/products/illustrator.html"><img src="https://img.shields.io/badge/Illustrator-330000?style=for-the-badge&logo=adobeillustrator&logoColor=FF9A00"/></a>
-  <a href="https://www.figma.com/"><img src="https://img.shields.io/badge/Figma-0AC97F?style=for-the-badge&logo=figma&logoColor=white"/></a>
-</p>
-
-### 🎬 Видео
-<p align="center">
-  <a href="https://www.adobe.com/products/premiere.html"><img src="https://img.shields.io/badge/Premiere%20Pro-2A0034?style=for-the-badge&logo=adobepremierepro&logoColor=CE82FF"/></a>
-  <a href="https://www.adobe.com/products/aftereffects.html"><img src="https://img.shields.io/badge/After%20Effects-1B0033?style=for-the-badge&logo=adobeaftereffects&logoColor=CE82FF"/></a>
-  <a href="https://www.capcut.com/"><img src="https://img.shields.io/badge/CapCut-000000?style=for-the-badge&logo=capcut&logoColor=white"/></a>
-</p>
-
-### 🎧 Звук и запись
-<p align="center">
-  <a href="https://www.image-line.com/fl-studio/"><img src="https://img.shields.io/badge/FL%20Studio-FF7F00?style=for-the-badge&logo=flstudio&logoColor=white"/></a>
-  <a href="https://www.reaper.fm/"><img src="https://img.shields.io/badge/Reaper-1A1A1A?style=for-the-badge&logo=reaper&logoColor=00FF00"/></a>
-</p>
-
-### ⚙️ Дополнительный софт
-<p align="center">
-  <a href="https://code.visualstudio.com/"><img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/></a>
-  <a href="https://www.microsoft.com/ru-ru/microsoft-365/word"><img src="https://img.shields.io/badge/Word-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white"/></a>
-  <a href="https://www.microsoft.com/ru-ru/microsoft-365/powerpoint"><img src="https://img.shields.io/badge/PowerPoint-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white"/></a>
-  <a href="https://www.microsoft.com/ru-ru/microsoft-365/excel"><img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/></a>
-  <a href="https://filezilla-project.org/"><img src="https://img.shields.io/badge/FileZilla-BF0000?style=for-the-badge&logo=filezilla&logoColor=white"/></a>
-  <a href="https://www.blender.org/"><img src="https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white"/></a>
-</p>
+| Project | Description | Stack |
+|---------|-------------|-------|
+| **[Orion](https://orionpc.ru)** | Offline voice AI assistant for Windows: speech recognition (Vosk/Whisper), desktop automation, plugin SDK and registry | Python, Electron, TypeScript |
+| **ONCONNECT** | Remote desktop control for Windows: Tauri desktop client, Rust/Axum backend, WebSocket signaling, SQLite | Rust, Tauri 2, React, WebRTC |
+| **A1 CRM** | Desktop shell for a production printing CRM and corporate Next.js website | Tauri 2, Next.js 15, React 19 |
+| **ST GROUP** | Corporate website, standalone CRM and client apps for Android, iOS, Desktop and Web | PHP, Kotlin, Swift, Electron |
+| **MUSICDROP** | Local music project manager for beatmakers and artists: library, metadata, packaging, publishing | Electron, React, TypeScript, SQLite |
+| **KREVO** | Cross-platform video publishing app with Rust core, idempotent job queue and 5 platform integrations | Rust, Tauri 2, React, SQLite |
+| **DROPVID** | Desktop app for publishing short videos to YouTube Shorts, VK, Telegram, Instagram, TikTok, RuTube | Electron, React, TypeScript |
+| **DirtyVPN** | Telegram VPN bot: Marzban/Reality, Mini App, YooKassa payments, referrals | Python, aiogram, SQLite |
 
 ---
 
-## 🖥 Мой ПК
+## Open-source repositories
 
-| Компонент | Характеристика | Описание |
-|:-----------|:----------------|:-----------|
-| **Видеокарта** | NVIDIA RTX 3050 Ti | Основная видеокарта для игр, AI и визуализации |
-| **Встроенная графика** | Intel HD Graphics | Используется для системных задач и энергосбережения |
-| **Процессор** | Intel Core i5-12450H @ 2.00 GHz | Сбалансированная производительность и стабильность |
-| **Оперативная память** | 32 GB DDR4 | Высокая скорость работы и многозадачность |
-| **Хранилище** | 4.5 TB SSD | Большой объём и мгновенная загрузка системы |
-| **Мышь** | Logitech G102 Lightsync | Игровая мышь с точным сенсором и RGB-подсветкой |
-| **Клавиатура** | PANTEON Mechanical Keyboard | Механическая клава с неон-свечением |
-| **Звуковая карта** | Behringer UMC22 | Аудиоинтерфейс для записи и сведения |
-| **Микрофон** | AKG 220 | Студийный микрофон для чистого вокала и инструментов |
-| **ОС** | Windows 11 Pro | Современная система для разработки и музыки |
+| Repository | Description |
+|------------|-------------|
+| **[student-journal](https://github.com/DirtyPlayBoy/student-journal)** | Student journal: schedule, attendance, grades and credits (Node.js + SQLite) |
+| **[ys-studio](https://github.com/DirtyPlayBoy/ys-studio)** | Landing page for YS! Studio beauty salon |
+| **[orion-plugins](https://github.com/DirtyPlayBoy/orion-plugins)** | Orion plugin SDKs, CLI, docs and examples |
+| **[orion-registry](https://github.com/DirtyPlayBoy/orion-registry)** | Orion plugin catalogue — digest-pinned index |
 
 ---
 
-<p align="center">
-  <img src="https://img.shields.io/badge/System-Windows%2011%20Pro-7F00FF?style=for-the-badge&logo=windows11&logoColor=white"/>
-  <img src="https://img.shields.io/badge/RAM-32 GB-8A2BE2?style=for-the-badge&logo=buffer&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Storage-4.5 TB SSD + HDD-00C853?style=for-the-badge&logo=dell&logoColor=white"/>
-</p>
+## Tech stack
 
+**Languages:** Python · TypeScript · JavaScript · Rust · PHP · SQL
 
----
+**Frontend:** React 19 · Next.js 15 · Tailwind CSS · Vite · Zustand
 
-## 🚀 Мои проекты
+**Desktop:** Tauri 2 · Electron · WebView2 · NSIS packaging
 
-| 🚀 Проект | 🔗 Ссылка | 💡 Что делает |
-|------------|-----------|----------------|
-| 🧠 **Orion Voice Assistant** | 🌐 <a href="https://orionpc.ru">orionpc.ru</a> | Голосовой AI-помощник для ПК - офлайн-распознавание речи, управление системой, лицензии, интеграции |
-| 🌌 **Space Milk Browser** | — | Экспериментальный браузер с кастомным UI, вкладками, аудио-индикаторами и AI-функциями |
-| 📈 **A1CRM** | — | CRM-система для бизнеса печати - расчёт, клиенты, PDF |
-| 🎵 **DirtyBeats** | <a href="https://101beat.com/ru/profile/14001">101beat.com/DirtyBeats</a> | Музыкальный бренд - биты, инструменталы и атмосферные треки |
+**Backend & data:** Axum · Node.js · SQLite · PostgreSQL · REST · WebSocket · Docker
+
+**Tools:** Git · GitHub Actions · Cargo · npm · Linux · Windows
 
 ---
 
-## 📊 GitHub статистика
+## Contact
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DirtyPlayBoy&show_icons=true&theme=radical&hide_border=true&title_color=b600ff&icon_color=ff00ff" height="165px"/>
-  <img src="https://streak-stats.demolab.com?user=DirtyPlayBoy&theme=radical&hide_border=true&ring=b600ff&fire=ff00ff&currStreakLabel=ffffff" height="165px"/>
-</p>
+- Website: [orionpc.ru](https://orionpc.ru)
+- Email: [evgenisalamakha@yandex.ru](mailto:evgenisalamakha@yandex.ru)
+- Telegram: [@dirtystudio](https://t.me/dirtystudio)
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DirtyPlayBoy&layout=compact&theme=radical&hide_border=true&title_color=b600ff"/>
-</p>
-
-<p align="center">
-  <img src="https://leetcard.jacoblin.cool/dirtyplayboy?theme=dark&border=0&radius=20" />
-</p>
-
-
----
-
-## 📫 Контакты
-
-<p align="center">
-  <a href="https://www.youtube.com/@DPlayBoy">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
-  </a>
-  <a href="https://t.me/dirtystudio">
-    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/>
-  </a>
-  <a href="mailto:evgenisalamakha@yandex.ru">
-    <img src="https://img.shields.io/badge/Email-8B89CC?style=for-the-badge&logo=yandex&logoColor=white"/>
-  </a>
-  <a href="https://101beat.com/ru/profile/14001">
-    <img src="https://img.shields.io/badge/DirtyBeats-FF7F00?style=for-the-badge&logo=musicbrainz&logoColor=white"/>
-  </a>
-</p>
-
----
-
-<p align="center">
-  ⭐ Если тебе близок мой стиль - поддержи проект звёздочкой  
-  <br><i>Dirty PlayBoy © 2025</i>
-</p>
+<p align="center"><i>Open to full-time and contract opportunities.</i></p>
